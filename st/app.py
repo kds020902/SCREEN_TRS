@@ -1,4 +1,4 @@
-"""Control panel: pick a region, watch it (anime) or read it once (manga), language, overlay UX & global hotkeys."""
+"""Control panel: pick a region and keep translating it, language, overlay UX & global hotkeys."""
 
 from __future__ import annotations
 
@@ -139,7 +139,6 @@ class Panel(QWidget):
         self.pipe = Pipeline(self.s)
         self.picker = RegionPicker()
         self.hotkeys = GlobalHotkeys()
-        self._mode = "watch"
         self._paused = False
         self._overlay_hidden = False
 
@@ -174,12 +173,9 @@ class Panel(QWidget):
         act_lay.setContentsMargins(12, 10, 12, 10)
         act_lay.setSpacing(8)
 
-        b_watch = QPushButton("애니 · 영역 지정 후 계속 감시 (F8)")
+        b_watch = QPushButton("영역 지정 후 지속 번역 (F8)")
         b_watch.setObjectName("primaryAnime")
-        b_once = QPushButton("만화 · 영역 지정 후 한 번 번역 (F9)")
-        b_once.setObjectName("primaryManga")
         act_lay.addWidget(b_watch)
-        act_lay.addWidget(b_once)
 
         row1 = QHBoxLayout()
         row1.setSpacing(6)
@@ -246,7 +242,7 @@ class Panel(QWidget):
         self.warn.setWordWrap(True)
         self.warn.setVisible(False)
 
-        self.state = QLabel("준비 완료 · F8(애니) / F9(만화)로 영역을 지정하세요")
+        self.state = QLabel("준비 완료 · F8로 번역할 영역을 지정하세요")
         self.state.setObjectName("stateLabel")
         self.state.setWordWrap(True)
 
@@ -260,8 +256,7 @@ class Panel(QWidget):
         lay.addWidget(self.state)
 
         # --- Signals ---
-        b_watch.clicked.connect(lambda: self._pick("watch"))
-        b_once.clicked.connect(lambda: self._pick("once"))
+        b_watch.clicked.connect(self._pick)
         self.b_pause.clicked.connect(self._pause)
         self.b_hide.clicked.connect(self._toggle_overlay)
         self.b_lock.clicked.connect(self._lock)
@@ -284,8 +279,7 @@ class Panel(QWidget):
 
     def _setup_shortcuts(self):
         bindings = [
-            ("F8", lambda: self._pick("watch")),
-            ("F9", lambda: self._pick("once")),
+            ("F8", self._pick),
             ("F10", self._pause),
             ("F11", self._toggle_overlay),
         ]
@@ -310,8 +304,7 @@ class Panel(QWidget):
         self.s.save()
         self.pipe.language_changed()
 
-    def _pick(self, mode):
-        self._mode = mode
+    def _pick(self):
         self._paused = False
         self.b_pause.setText("일시정지 (F10)")
         self._refresh_btn(self.b_pause, False)
@@ -326,11 +319,8 @@ class Panel(QWidget):
         self.s.save()
         if self._overlay_hidden:
             self._toggle_overlay()
-        if self._mode == "watch":
-            self.pipe.watch(rect)
-            self.state.setText(f"감시 중 {rect}")
-        else:
-            self.pipe.once(rect)
+        self.pipe.watch(rect)
+        self.state.setText(f"번역 중 {rect}")
 
     def _pick_failed(self, message: str):
         self.state.setText("영역 오류: " + message)
@@ -351,9 +341,9 @@ class Panel(QWidget):
             self._paused = False
             self.b_pause.setText("일시정지 (F10)")
             self._refresh_btn(self.b_pause, False)
-            self.state.setText("감시 중")
+            self.state.setText("번역 중")
         else:
-            self.state.setText("먼저 F8 또는 F9로 영역을 지정해 주세요")
+            self.state.setText("먼저 F8로 영역을 지정해 주세요")
 
     def _toggle_overlay(self):
         self._overlay_hidden = not self._overlay_hidden
