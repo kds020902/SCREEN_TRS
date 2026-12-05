@@ -308,6 +308,7 @@ class Panel(QWidget):
     def _lang(self, i):
         self.s.source_lang = LANGS[i][0]
         self.s.save()
+        self.pipe.language_changed()
 
     def _pick(self, mode):
         self._mode = mode
