@@ -19,7 +19,7 @@ EASYOCR_DIR = CACHE / "easyocr"
 
 @dataclass
 class Settings:
-    source_lang: str = "ja"            # "ja" or "en"
+    source_lang: str = "ja"            # "ja", "en" or "ru"
     target_lang: str = "KO"            # DeepL target
     interval_ms: int = 500             # anime mode: how often the region is looked at
     change_threshold: float = 4.0      # mean absolute pixel difference (0-255) that counts as "changed"

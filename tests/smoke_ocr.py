@@ -19,3 +19,7 @@ for img, lang in ((ja, "ja"), (en, "en")):
     t = time.time(); txt = o.read(img, lang); t1 = time.time() - t
     t = time.time(); o.read(img, lang); t2 = time.time() - t
     print(lang, repr(txt), f"first {t1:.1f}s, again {t2:.2f}s")
+
+ru = Image.new("RGB", (900, 90), "white"); ImageDraw.Draw(ru).text((20, 15), "Куда ты идёшь сегодня?", fill="black",
+                                                                     font=ImageFont.truetype("C:/Windows/Fonts/arial.ttf", 48))
+t = time.time(); txt = o.read(ru, "ru"); print("ru", repr(txt), f"first {time.time() - t:.1f}s")

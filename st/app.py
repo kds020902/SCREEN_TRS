@@ -14,6 +14,8 @@ from .overlay import Overlay
 from .region import RegionPicker
 from .worker import Pipeline
 
+LANGS = [("ja", "일본어 → 한국어"), ("en", "영어 → 한국어"), ("ru", "러시아어 → 한국어")]
+
 
 class Panel(QWidget):
     def __init__(self):
@@ -25,8 +27,8 @@ class Panel(QWidget):
         self.picker = RegionPicker()
         self._mode = "watch"
 
-        self.lang = QComboBox(); self.lang.addItems(["일본어 → 한국어", "영어 → 한국어"])
-        self.lang.setCurrentIndex(0 if self.s.source_lang == "ja" else 1)
+        self.lang = QComboBox(); self.lang.addItems([name for _, name in LANGS])
+        self.lang.setCurrentIndex(next((i for i, (c, _) in enumerate(LANGS) if c == self.s.source_lang), 0))
         self.lang.currentIndexChanged.connect(self._lang)
         b_watch = QPushButton("애니: 영역 지정 후 계속 감시 (F8)")
         b_once = QPushButton("만화: 영역 지정 후 한 번 번역 (F9)")
@@ -62,7 +64,7 @@ class Panel(QWidget):
         self.overlay.show()
 
     def _lang(self, i):
-        self.s.source_lang = "ja" if i == 0 else "en"
+        self.s.source_lang = LANGS[i][0]
         self.s.save()
 
     def _pick(self, mode):

@@ -29,11 +29,14 @@ def changed(a: Image.Image | None, b: Image.Image, threshold: float) -> bool:
 
 
 class OCR:
-    """Japanese: manga-ocr (vertical text, furigana); English: EasyOCR. GPU when CUDA is available."""
+    """Japanese: manga-ocr (vertical text, furigana); English and Russian: EasyOCR (Russian with the Cyrillic model,
+    which also reads Latin letters). GPU when CUDA is available."""
+
+    EASYOCR_LANGS = {"en": ["en"], "ru": ["ru", "en"]}
 
     def __init__(self):
         self._ja = None
-        self._en = None
+        self._readers = {}
 
     def read(self, image: Image.Image, lang: str) -> str:
         if lang == "ja":
@@ -41,13 +44,14 @@ class OCR:
                 from manga_ocr import MangaOcr
                 self._ja = MangaOcr()
             return self._ja(image).strip()
-        if self._en is None:
+        if lang not in self._readers:
             import easyocr
             import torch
             EASYOCR_DIR.mkdir(parents=True, exist_ok=True)
-            self._en = easyocr.Reader(["en"], gpu=torch.cuda.is_available(), model_storage_directory=str(EASYOCR_DIR),
-                                      user_network_directory=str(EASYOCR_DIR), verbose=False)
-        lines = self._en.readtext(np.asarray(image), detail=0, paragraph=True)
+            self._readers[lang] = easyocr.Reader(self.EASYOCR_LANGS[lang], gpu=torch.cuda.is_available(),
+                                                 model_storage_directory=str(EASYOCR_DIR),
+                                                 user_network_directory=str(EASYOCR_DIR), verbose=False)
+        lines = self._readers[lang].readtext(np.asarray(image), detail=0, paragraph=True)
         return " ".join(s.strip() for s in lines if s.strip())
 
 
