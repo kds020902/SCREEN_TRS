@@ -1,0 +1,412 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Screen Translator — 실시간 화면 번역 오버레이</title>
+  <style>
+    :root {
+      --bg: #0c1017;
+      --surface: #141a24;
+      --surface-2: #1b2331;
+      --border: #263144;
+      --text: #eef2f7;
+      --muted: #94a3b8;
+      --accent: #3b82f6;
+      --accent-hover: #2563eb;
+      --emerald: #10b981;
+      --warn: #f59e0b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Pretendard', 'Malgun Gothic', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      background: radial-gradient(circle at 20% 0%, rgba(59, 130, 246, 0.14), transparent 45%),
+                  radial-gradient(circle at 85% 10%, rgba(16, 185, 129, 0.10), transparent 40%),
+                  var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    a { color: #60a5fa; text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .container {
+      max-width: 980px;
+      margin: 0 auto;
+      padding: 36px 20px 72px;
+    }
+    header.hero {
+      text-align: center;
+      padding: 44px 24px 40px;
+      background: linear-gradient(180deg, rgba(20, 26, 36, 0.92), rgba(14, 19, 28, 0.96));
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.35);
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      margin-bottom: 18px;
+    }
+    .badge {
+      display: inline-block;
+      padding: 4px 12px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 600;
+      background: var(--surface-2);
+      border: 1px solid var(--border);
+      color: #cbd5e1;
+    }
+    .badge.primary {
+      background: rgba(59, 130, 246, 0.16);
+      border-color: rgba(59, 130, 246, 0.45);
+      color: #93c5fd;
+    }
+    h1 {
+      margin: 0 0 12px;
+      font-size: clamp(28px, 4.5vw, 42px);
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+    .subtitle {
+      max-width: 640px;
+      margin: 0 auto 28px;
+      color: var(--muted);
+      font-size: 16px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 12px;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 13px 22px;
+      border-radius: 12px;
+      font-weight: 700;
+      font-size: 15px;
+      border: 1px solid var(--border);
+      transition: transform 0.12s ease, background 0.15s ease;
+    }
+    .btn:hover { text-decoration: none; transform: translateY(-1px); }
+    .btn-primary {
+      background: var(--accent);
+      border-color: #60a5fa;
+      color: #ffffff;
+    }
+    .btn-primary:hover { background: var(--accent-hover); }
+    .btn-secondary {
+      background: var(--surface-2);
+      color: var(--text);
+    }
+    .btn-secondary:hover { background: #243044; }
+    .meta-note {
+      margin-top: 14px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    section { margin-top: 40px; }
+    h2 {
+      font-size: 21px;
+      margin: 0 0 16px;
+      letter-spacing: -0.01em;
+    }
+    .grid-3 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 20px;
+    }
+    .step-num {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 28px;
+      height: 28px;
+      border-radius: 8px;
+      background: rgba(59, 130, 246, 0.2);
+      color: #93c5fd;
+      font-weight: 800;
+      font-size: 14px;
+      margin-bottom: 10px;
+    }
+    .card h3 {
+      margin: 0 0 8px;
+      font-size: 16px;
+    }
+    .card p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .code-box {
+      position: relative;
+      margin-top: 12px;
+      background: #0b0f16;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 12px 76px 12px 14px;
+      font-family: Consolas, 'Courier New', monospace;
+      font-size: 12.5px;
+      color: #e2e8f0;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+    .copy-btn {
+      position: absolute;
+      right: 8px;
+      top: 50%;
+      transform: translateY(-50%);
+      background: var(--surface-2);
+      color: #e2e8f0;
+      border: 1px solid var(--border);
+      border-radius: 7px;
+      padding: 5px 10px;
+      font-size: 12px;
+      cursor: pointer;
+    }
+    .copy-btn:hover { background: #2a374d; }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      overflow: hidden;
+      font-size: 14px;
+    }
+    th, td {
+      text-align: left;
+      padding: 12px 16px;
+      border-bottom: 1px solid var(--border);
+    }
+    th {
+      background: var(--surface-2);
+      color: #cbd5e1;
+      font-weight: 700;
+    }
+    tr:last-child td { border-bottom: none; }
+    kbd {
+      display: inline-block;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: var(--surface-2);
+      border: 1px solid #3a4a64;
+      font-family: Consolas, monospace;
+      font-size: 12.5px;
+      color: #f8fafc;
+    }
+    .notice {
+      background: rgba(245, 158, 11, 0.10);
+      border: 1px solid rgba(245, 158, 11, 0.4);
+      border-radius: 14px;
+      padding: 16px 20px;
+      font-size: 14px;
+      color: #fde68a;
+    }
+    .notice ul { margin: 8px 0 0; padding-left: 20px; }
+    .notice li { margin-bottom: 4px; }
+    .shot-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+    .shot-slot {
+      background: var(--surface);
+      border: 1.5px dashed #36465f;
+      border-radius: 14px;
+      padding: 28px 20px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 13.5px;
+    }
+    .shot-slot strong {
+      display: block;
+      color: var(--text);
+      font-size: 15px;
+      margin-bottom: 6px;
+    }
+    .shot-slot img {
+      max-width: 100%;
+      border-radius: 10px;
+      display: block;
+      margin: 0 auto 10px;
+    }
+    footer {
+      margin-top: 48px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      text-align: center;
+      font-size: 13px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="hero">
+      <div class="badges">
+        <span class="badge primary">Windows 10 / 11</span>
+        <span class="badge">일본어 세로쓰기 · 후리가나</span>
+        <span class="badge">영어 · 러시아어 → 한국어</span>
+        <span class="badge">NVIDIA GPU 가속</span>
+      </div>
+      <h1>Screen Translator</h1>
+      <p class="subtitle">
+        마우스로 영역을 드래그하면 화면 속 글자를 실시간으로 읽어 DeepL로 번역하고,
+        클릭이 통과되는 투명 자막 창에 바로 띄워 줍니다.
+      </p>
+      <div class="cta-row">
+        <!-- 저장소 공개 후 아래 Releases URL을 실제 주소로 맞추세요 -->
+        <a class="btn btn-primary" href="https://github.com/kds020902/SCREEN_TRS/releases/latest">
+          ⬇ 최신 Windows 배포본 다운로드
+        </a>
+        <a class="btn btn-secondary" href="https://github.com/kds020902/SCREEN_TRS">
+          GitHub 저장소 보기
+        </a>
+        <a class="btn btn-secondary" href="./DOWNLOAD.md">
+          자세한 설치 안내
+        </a>
+      </div>
+      <div class="meta-note">
+        포터블 폴더 배포 (2GB 이하 분할 압축 · 해제 시 약 7GB · OCR 모델 포함) · DeepL 무료 API 키 필요 (월 50만 자)
+      </div>
+    </header>
+
+    <section>
+      <h2>실행 화면 미리보기</h2>
+      <div class="shot-grid">
+        <div class="shot-slot">
+          <!-- 스크린샷 추가 시: <img src="./screenshots/main_overlay.png" alt="제어판과 자막 오버레이" /> -->
+          <strong>제어판 &amp; 투명 자막 오버레이</strong>
+          <code>docs/screenshots/main_overlay.png</code>를 추가하면 여기에 표시됩니다.
+        </div>
+        <div class="shot-slot">
+          <!-- 스크린샷 추가 시: <img src="./screenshots/history_window.png" alt="지난 대사 기록 창" /> -->
+          <strong>지난 대사 기록 창</strong>
+          <code>docs/screenshots/history_window.png</code>를 추가하면 여기에 표시됩니다.
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>3단계로 바로 시작하기</h2>
+      <div class="grid-3">
+        <div class="card">
+          <div class="step-num">1</div>
+          <h3>다운로드 &amp; 압축 해제</h3>
+          <p>
+            최신 릴리스를 내려받아 원하는 폴더에 압축을 풉니다.
+            분할 압축이라면 모든 파일을 같은 폴더에 두고 <code>.001</code> 파일을 7-Zip으로 풀어 주세요.
+          </p>
+        </div>
+        <div class="card">
+          <div class="step-num">2</div>
+          <h3>DeepL 무료 API 키 등록</h3>
+          <p>
+            <a href="https://www.deepl.com/ko/pro-api" target="_blank" rel="noopener">DeepL API Free</a>에서
+            개인 키를 발급받아 Windows 환경변수 <code>DEEPL_API_KEY</code>에 등록합니다.
+          </p>
+          <div class="code-box">
+            <span id="ps-cmd">[Environment]::SetEnvironmentVariable("DEEPL_API_KEY","내_키","User")</span>
+            <button class="copy-btn" type="button" onclick="copyCmd()">복사</button>
+          </div>
+        </div>
+        <div class="card">
+          <div class="step-num">3</div>
+          <h3>실행 후 F8 드래그</h3>
+          <p>
+            <code>ScreenTranslator.exe</code>를 실행하고 <kbd>F8</kbd>을 눌러
+            자막·말풍선 영역을 드래그하면 글자가 바뀔 때마다 자동으로 번역됩니다.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>주요 기능</h2>
+      <div class="grid-3">
+        <div class="card">
+          <h3>3개 언어 로컬 GPU OCR</h3>
+          <p>일본어 세로쓰기·후리가나는 <code>manga-ocr</code>, 영어·러시아어는 <code>EasyOCR</code>로 GPU에서 빠르게 인식합니다.</p>
+        </div>
+        <div class="card">
+          <h3>방해 없는 투명 자막 창</h3>
+          <p>화면 캡처에서 자기 자신을 제외해 번역 루프를 막고, 잠금 시 클릭이 아래 창으로 그대로 통과합니다.</p>
+        </div>
+        <div class="card">
+          <h3>자유로운 커스터마이징</h3>
+          <p>드래그 이동, 모서리 크기 조절, 배경 투명도 슬라이더, 글자 크기, 원문 표시 토글과 지난 대사 기록 복사까지 지원합니다.</p>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <h2>단축키 &amp; 시스템 요구사항</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>단축키 / 항목</th>
+            <th>설명</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><kbd>F8</kbd></td>
+            <td><strong>영역 지정 후 지속 번역</strong> — 드래그한 영역을 계속 감시하며 글자가 바뀔 때만 번역</td>
+          </tr>
+          <tr>
+            <td><kbd>F10</kbd></td>
+            <td>감시 일시정지 / 다시 시작</td>
+          </tr>
+          <tr>
+            <td><kbd>F11</kbd></td>
+            <td>오버레이 자막 창 숨기기 / 보이기</td>
+          </tr>
+          <tr>
+            <td><strong>권장 환경</strong></td>
+            <td>Windows 10 (2004+) / Windows 11 · NVIDIA GPU(CUDA) 권장 · 여유 공간 8GB · 인터넷 연결</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section>
+      <div class="notice">
+        <strong>사용 전 꼭 확인하세요</strong>
+        <ul>
+          <li><strong>API 키 보안:</strong> <code>DEEPL_API_KEY</code>는 본인 PC 환경변수에만 저장하며, 남에게 공유하지 마세요.</li>
+          <li><strong>Windows SmartScreen:</strong> 개인 빌드 미서명 실행 파일이라 경고가 뜰 수 있습니다. <em>추가 정보 → 실행</em>으로 실행하세요.</li>
+          <li><strong>DRM 영상:</strong> 넷플릭스·라프텔 등에서 화면이 검게 나오면 브라우저 설정에서 <em>하드웨어 가속</em>을 끄고 재시작하세요.</li>
+        </ul>
+      </div>
+    </section>
+
+    <footer>
+      Screen Translator · <strong>GPL-3.0</strong> 라이선스 · 소스 코드 및 서드파티 고지는
+      <a href="https://github.com/kds020902/SCREEN_TRS">GitHub 저장소</a>에서 확인할 수 있습니다.
+    </footer>
+  </div>
+
+  <script>
+    function copyCmd() {
+      const text = document.getElementById('ps-cmd').textContent;
+      navigator.clipboard.writeText(text).then(() => {
+        const btn = document.querySelector('.copy-btn');
+        btn.textContent = '복사됨';
+        setTimeout(() => (btn.textContent = '복사'), 1500);
+      });
+    }
+  </script>
+</body>
+</html>
