@@ -7,3 +7,4 @@ build/
 dist/
 build.log
 release/
+deepl_key.bin

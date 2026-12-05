@@ -20,7 +20,7 @@ ROOT = Path(__file__).resolve().parent
 APP = ROOT / "dist" / "ScreenTranslator"
 OUT = ROOT / "release"
 VOLUME = 1900 * 1024 * 1024
-SKIP = {"settings.json"}
+SKIP = {"settings.json", "deepl_key.bin"}          # personal settings and the encrypted DeepL key never ship
 
 
 def main():

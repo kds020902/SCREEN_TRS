@@ -56,7 +56,8 @@ class OCR:
 
 
 class Translator:
-    """DeepL. The key is read from the environment variable DEEPL_API_KEY only (never stored in files)."""
+    """DeepL. The key comes from the app settings (st/secret.py, DPAPI-encrypted) or, if none was entered there,
+    from the environment variable DEEPL_API_KEY."""
 
     def __init__(self, target: str = "KO", cache_size: int = 500):
         self.target = target
@@ -66,12 +67,17 @@ class Translator:
 
     def _deepl(self):
         if self._client is None:
-            key = os.environ.get("DEEPL_API_KEY")
+            from .secret import load_key
+            key = load_key() or os.environ.get("DEEPL_API_KEY")
             if not key:
-                raise RuntimeError("DEEPL_API_KEY 환경변수가 없습니다")
+                raise RuntimeError("DeepL 키가 없습니다. 제어판의 'DeepL 키 설정'에서 입력하세요")
             import deepl
             self._client = deepl.Translator(key)
         return self._client
+
+    def reset_key(self) -> None:
+        """The key was changed in the app: connect again with the new key on the next translation."""
+        self._client = None
 
     def translate(self, text: str, source: str, context: str = "") -> str:
         key = (source, text)

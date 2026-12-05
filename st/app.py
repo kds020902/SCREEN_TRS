@@ -20,6 +20,7 @@ from PyQt6.QtWidgets import (
 )
 
 from .config import Settings
+from .secret import delete_key, load_key, save_key
 from .history import HistoryWindow
 from .hotkeys import GlobalHotkeys
 from .overlay import Overlay
@@ -152,12 +153,15 @@ class Panel(QWidget):
         hdr = QHBoxLayout()
         title = QLabel("번역 언어")
         title.setProperty("class", "sectionTitle")
-        has_key = bool(os.environ.get("DEEPL_API_KEY"))
-        self.key = QLabel("● DeepL 키 확인됨" if has_key else "⚠ DEEPL_API_KEY 없음")
-        self.key.setObjectName("keyOk" if has_key else "keyWarn")
+        self.key = QLabel("")
+        self.b_key = QPushButton("DeepL 키 설정")
+        self.b_key.setObjectName("miniBtn")
+        self.b_key.clicked.connect(self._edit_key)
+        self._refresh_key_label()
         hdr.addWidget(title)
         hdr.addStretch(1)
         hdr.addWidget(self.key)
+        hdr.addWidget(self.b_key)
         top_lay.addLayout(hdr)
 
         self.lang = QComboBox()
@@ -293,6 +297,39 @@ class Panel(QWidget):
             self.state.setText(
                 f"전역 단축키 일부 미등록({', '.join(failed_global)}) · 제어판이 선택된 상태에서는 동작해요"
             )
+
+    def _refresh_key_label(self):
+        source = "앱 설정" if load_key() else ("환경변수" if os.environ.get("DEEPL_API_KEY") else "")
+        self.key.setText(f"● DeepL 키 확인됨 ({source})" if source else "⚠ DeepL 키 없음")
+        self.key.setObjectName("keyOk" if source else "keyWarn")
+        self.key.style().unpolish(self.key)
+        self.key.style().polish(self.key)
+
+    def _edit_key(self):
+        """Enter / replace / remove the DeepL key. Checked with DeepL before it is saved (encrypted, this PC only)."""
+        from PyQt6.QtWidgets import QInputDialog, QLineEdit, QMessageBox
+        key, ok = QInputDialog.getText(self, "DeepL 키 설정",
+                                       "DeepL API 키를 붙여넣으세요. 비워 두고 확인하면 저장된 키를 지웁니다.\n"
+                                       "키는 이 PC의 현재 Windows 사용자만 풀 수 있게 암호화해 저장합니다.",
+                                       QLineEdit.EchoMode.Password)
+        if not ok:
+            return
+        key = key.strip()
+        if not key:
+            delete_key()
+        else:
+            try:
+                import deepl
+                usage = deepl.Translator(key).get_usage()
+            except Exception as e:      # wrong key, no network, ...
+                QMessageBox.warning(self, "DeepL 키 확인 실패", f"키를 확인하지 못했어요.\n{type(e).__name__}: {e}")
+                return
+            save_key(key)
+            c = usage.character
+            if c and c.limit:
+                self.state.setText(f"DeepL 키 저장됨 · 이번 달 사용량 {c.count:,} / {c.limit:,}자")
+        self.pipe.tr.reset_key()
+        self._refresh_key_label()
 
     def _refresh_btn(self, btn: QPushButton, active: bool):
         btn.setProperty("active", active)
