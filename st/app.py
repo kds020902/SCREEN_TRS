@@ -320,7 +320,7 @@ class Panel(QWidget):
         else:
             try:
                 import deepl
-                usage = deepl.Translator(key).get_usage()
+                usage = deepl.DeepLClient(key).get_usage()
             except Exception as e:      # wrong key, no network, ...
                 QMessageBox.warning(self, "DeepL 키 확인 실패", f"키를 확인하지 못했어요.\n{type(e).__name__}: {e}")
                 return

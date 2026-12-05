@@ -72,7 +72,7 @@ class Translator:
             if not key:
                 raise RuntimeError("DeepL 키가 없습니다. 제어판의 'DeepL 키 설정'에서 입력하세요")
             import deepl
-            self._client = deepl.Translator(key)
+            self._client = deepl.DeepLClient(key)
         return self._client
 
     def reset_key(self) -> None:
