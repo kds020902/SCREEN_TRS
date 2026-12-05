@@ -1,0 +1,18 @@
+# Direct runtime/build dependencies from the working Windows Python 3.13.3 environment.
+# Install torch/torchvision separately with the appropriate CPU/CUDA wheel index;
+# README.md records the tested CUDA 12.6 pair. This is not a transitive lockfile.
+PyQt6==6.12.1
+mss==10.2.0
+numpy==2.5.4
+Pillow==13.0.0
+manga-ocr==0.1.16
+easyocr==1.7.2
+deepl==2.0.0
+transformers==5.26.0
+tokenizers==0.23.3
+huggingface-hub==2.6.0
+safetensors==0.8.0
+unidic-lite==1.0.8
+pyinstaller==6.22.3
+py7zr==1.1.4
+multivolumefile==0.2.3
