@@ -41,6 +41,11 @@ def main():
         with py7zr.SevenZipFile(vol, "w", filters=[{"id": py7zr.FILTER_LZMA2, "preset": 1}]) as z:
             for p in files:
                 z.write(p, f"ScreenTranslator/{p.relative_to(APP).as_posix()}")
+    # multivolumefile names parts .0001; 7-Zip expects .001 - rename
+    for p in sorted(OUT.glob(base.name + ".*")):
+        num = p.suffix.lstrip(".")
+        if num.isdigit() and len(num) != 3:
+            p.rename(p.with_suffix(f".{int(num):03d}"))
     parts = sorted(OUT.glob(base.name + ".*"))
     lines = []
     for p in parts:
