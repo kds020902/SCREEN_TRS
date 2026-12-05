@@ -1,0 +1,1474 @@
+[
+  {
+    "name": "altgraph",
+    "version": "0.17.5",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [
+      "Documentation, https://altgraph.readthedocs.io/en/latest/",
+      "Issue tracker, https://github.com/ronaldoussoren/altgraph/issues",
+      "Repository, https://github.com/ronaldoussoren/altgraph"
+    ],
+    "home_page": "https://altgraph.readthedocs.io",
+    "notice_files": [
+      "licenses/third-party/altgraph-0.17.5/altgraph-0.17.5.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "annotated-doc",
+    "version": "0.0.7",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/fastapi/annotated-doc",
+      "Documentation, https://github.com/fastapi/annotated-doc",
+      "Repository, https://github.com/fastapi/annotated-doc",
+      "Issues, https://github.com/fastapi/annotated-doc/issues",
+      "Changelog, https://github.com/fastapi/annotated-doc/release-notes.md"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/annotated-doc-0.0.7/annotated_doc-0.0.7.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "annotated-types",
+    "version": "0.8.0",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/annotated-types/annotated-types",
+      "Source, https://github.com/annotated-types/annotated-types",
+      "Changelog, https://github.com/annotated-types/annotated-types/releases"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/annotated-types-0.8.0/annotated_types-0.8.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "anyio",
+    "version": "4.16.0",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Documentation, https://anyio.readthedocs.io/en/latest/",
+      "Changelog, https://anyio.readthedocs.io/en/stable/versionhistory.html",
+      "Source code, https://github.com/agronholm/anyio",
+      "Issue tracker, https://github.com/agronholm/anyio/issues"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/anyio-4.16.0/anyio-4.16.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "backports.zstd",
+    "version": "1.8.1",
+    "license_expression": "PSF-2.0",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/rogdham/backports.zstd",
+      "Source, https://github.com/rogdham/backports.zstd"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/backports.zstd-1.8.1/backports_zstd-1.8.1.dist-info/licenses/LICENSE.txt",
+      "licenses/third-party/backports.zstd-1.8.1/backports_zstd-1.8.1.dist-info/licenses/LICENSE_zstd.txt"
+    ]
+  },
+  {
+    "name": "brotli",
+    "version": "1.2.1",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [],
+    "home_page": "https://github.com/google/brotli",
+    "notice_files": [
+      "licenses/third-party/brotli-1.2.1/brotli-1.2.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "certifi",
+    "version": "2026.11.20",
+    "license_expression": null,
+    "license_metadata_summary": "MPL-2.0",
+    "project_urls": [
+      "Source, https://github.com/certifi/python-certifi"
+    ],
+    "home_page": "https://github.com/certifi/python-certifi",
+    "notice_files": [
+      "licenses/third-party/certifi-2026.11.20/certifi-2026.11.20.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "charset-normalizer",
+    "version": "3.5.3",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [
+      "Changelog, https://github.com/jawah/charset_normalizer/blob/master/CHANGELOG.md",
+      "Documentation, https://charset-normalizer.readthedocs.io/",
+      "Code, https://github.com/jawah/charset_normalizer",
+      "Issue tracker, https://github.com/jawah/charset_normalizer/issues"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/charset-normalizer-3.5.3/charset_normalizer-3.5.3.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "click",
+    "version": "8.5.1",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changes, https://click.palletsprojects.com/page/changes/",
+      "Chat, https://discord.gg/pallets",
+      "Documentation, https://click.palletsprojects.com/",
+      "Donate, https://palletsprojects.com/donate",
+      "Source, https://github.com/pallets/click/"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/click-8.5.1/click-8.5.1.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "colorama",
+    "version": "0.4.6",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/tartley/colorama"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/colorama-0.4.6/colorama-0.4.6.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "deepl",
+    "version": "2.0.0",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [
+      "Bug Tracker, https://github.com/DeepLcom/deepl-python/issues",
+      "Documentation, https://www.deepl.com/docs-api/",
+      "Repository, https://github.com/DeepLcom/deepl-python"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/deepl-2.0.0/deepl-2.0.0.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "easyocr",
+    "version": "1.7.2",
+    "license_expression": null,
+    "license_metadata_summary": "Apache License 2.0",
+    "project_urls": [],
+    "home_page": "https://github.com/jaidedai/easyocr",
+    "notice_files": [
+      "licenses/third-party/easyocr-1.7.2/easyocr-1.7.2.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "filelock",
+    "version": "4.2.4",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Documentation, https://py-filelock.readthedocs.io",
+      "Homepage, https://github.com/tox-dev/py-filelock",
+      "Source, https://github.com/tox-dev/py-filelock",
+      "Tracker, https://github.com/tox-dev/py-filelock/issues"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/filelock-4.2.4/filelock-4.2.4.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "fire",
+    "version": "0.7.1",
+    "license_expression": null,
+    "license_metadata_summary": "Apache-2.0",
+    "project_urls": [
+      "Homepage, https://github.com/google/python-fire",
+      "Repository, https://github.com/google/python-fire"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/fire-0.7.1/fire-0.7.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "fsspec",
+    "version": "2026.9.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://filesystem-spec.readthedocs.io/en/latest/changelog.html",
+      "Documentation, https://filesystem-spec.readthedocs.io/en/latest/",
+      "Homepage, https://github.com/fsspec/filesystem_spec"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/fsspec-2026.9.0/fsspec-2026.9.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "fugashi",
+    "version": "1.5.2",
+    "license_expression": "MIT AND BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "source, https://github.com/polm/fugashi",
+      "funding, https://github.com/sponsors/polm"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/fugashi-1.5.2/fugashi-1.5.2.dist-info/licenses/LICENSE",
+      "licenses/third-party/fugashi-1.5.2/fugashi-1.5.2.dist-info/licenses/LICENSE.mecab"
+    ]
+  },
+  {
+    "name": "h11",
+    "version": "0.16.0",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [],
+    "home_page": "https://github.com/python-hyper/h11",
+    "notice_files": [
+      "licenses/third-party/h11-0.16.0/h11-0.16.0.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "hf-xet",
+    "version": "1.8.0",
+    "license_expression": "Apache-2.0",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Documentation, https://huggingface.co/docs/hub/xet/index",
+      "Homepage, https://github.com/huggingface/xet-core",
+      "Issues, https://github.com/huggingface/xet-core/issues",
+      "Repository, https://github.com/huggingface/xet-core.git"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/hf-xet-1.8.0/hf_xet-1.8.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "httpcore2",
+    "version": "2.18.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpcore2/CHANGELOG.md",
+      "Homepage, https://github.com/pydantic/httpx2",
+      "Source, https://github.com/pydantic/httpx2/blob/main/src/httpcore2"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/httpcore2-2.18.0/httpcore2-2.18.0.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "httpx2",
+    "version": "2.18.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://github.com/pydantic/httpx2/blob/main/src/httpx2/CHANGELOG.md",
+      "Homepage, https://github.com/pydantic/httpx2",
+      "Source, https://github.com/pydantic/httpx2"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/httpx2-2.18.0/httpx2-2.18.0.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "huggingface_hub",
+    "version": "2.6.0",
+    "license_expression": null,
+    "license_metadata_summary": "Apache-2.0",
+    "project_urls": [],
+    "home_page": "https://github.com/huggingface/huggingface_hub",
+    "notice_files": [
+      "licenses/third-party/huggingface_hub-2.6.0/huggingface_hub-2.6.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "idna",
+    "version": "3.21",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://github.com/kjd/idna/blob/master/HISTORY.md",
+      "Issue tracker, https://github.com/kjd/idna/issues",
+      "Source, https://github.com/kjd/idna"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/idna-3.21/idna-3.21.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "ImageIO",
+    "version": "2.38.2",
+    "license_expression": "BSD-2-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "homepage, https://github.com/imageio/imageio",
+      "download, http://pypi.python.org/pypi/imageio",
+      "source, https://github.com/imageio/imageio",
+      "documentation, https://imageio.readthedocs.io"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/ImageIO-2.38.2/imageio-2.38.2.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "inflate64",
+    "version": "1.0.4",
+    "license_expression": null,
+    "license_metadata_summary": "LGPL-2.1-or-later",
+    "project_urls": [
+      "Source, https://github.com/miurahr/inflate64",
+      "Homepage, https://inflate64.readthedocs.io/",
+      "Documentation, https://inflate64.readthedocs.io/en/stable/",
+      "Bug Tracker, https://github.com/miurahr/inflate64/issues",
+      "Changelog, https://inflate64.readthedocs.io/en/latest/changelog.html"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/inflate64-1.0.4/inflate64-1.0.4.dist-info/licenses/COPYING"
+    ]
+  },
+  {
+    "name": "jaconv",
+    "version": "0.5.0",
+    "license_expression": null,
+    "license_metadata_summary": "MIT License",
+    "project_urls": [],
+    "home_page": "https://github.com/ikegami-yukino/jaconv",
+    "notice_files": [
+      "licenses/third-party/jaconv-0.5.0/jaconv-0.5.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "Jinja2",
+    "version": "3.1.6",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changes, https://jinja.palletsprojects.com/changes/",
+      "Chat, https://discord.gg/pallets",
+      "Documentation, https://jinja.palletsprojects.com/",
+      "Donate, https://palletsprojects.com/donate",
+      "Source, https://github.com/pallets/jinja/"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/Jinja2-3.1.6/jinja2-3.1.6.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "kernels",
+    "version": "0.19.1",
+    "license_expression": null,
+    "license_metadata_summary": "Apache-2.0",
+    "project_urls": [],
+    "home_page": "https://github.com/huggingface/kernels",
+    "notice_files": []
+  },
+  {
+    "name": "lazy-loader",
+    "version": "0.6",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Home, https://scientific-python.org/specs/spec-0001/",
+      "Source, https://github.com/scientific-python/lazy-loader"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/lazy-loader-0.6/lazy_loader-0.6.dist-info/licenses/LICENSE.md"
+    ]
+  },
+  {
+    "name": "loguru",
+    "version": "0.8.0",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://github.com/Delgan/loguru/blob/master/CHANGELOG.rst",
+      "Documentation, https://loguru.readthedocs.io/en/stable/index.html",
+      "Homepage, https://github.com/Delgan/loguru"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/loguru-0.8.0/loguru-0.8.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "manga-ocr",
+    "version": "0.1.16",
+    "license_expression": null,
+    "license_metadata_summary": "Apache License\n                           Version 2.0, January 2004\n                        http://www.apache.org/licenses/\n\n   TERMS AND CONDITIONS FOR USE, REPRODUCTION, AND DIST",
+    "project_urls": [
+      "Homepage, https://github.com/kha-white/manga-ocr"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/manga-ocr-0.1.16/manga_ocr-0.1.16.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "markdown-it-py",
+    "version": "4.3.0",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Documentation, https://markdown-it-py.readthedocs.io",
+      "Homepage, https://github.com/executablebooks/markdown-it-py"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/markdown-it-py-4.3.0/markdown_it_py-4.3.0.dist-info/licenses/LICENSE",
+      "licenses/third-party/markdown-it-py-4.3.0/markdown_it_py-4.3.0.dist-info/licenses/LICENSE.markdown-it"
+    ]
+  },
+  {
+    "name": "MarkupSafe",
+    "version": "3.0.3",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Donate, https://palletsprojects.com/donate",
+      "Documentation, https://markupsafe.palletsprojects.com/",
+      "Changes, https://markupsafe.palletsprojects.com/page/changes/",
+      "Source, https://github.com/pallets/markupsafe/",
+      "Chat, https://discord.gg/pallets"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/MarkupSafe-3.0.3/markupsafe-3.0.3.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "mdurl",
+    "version": "0.1.2",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/executablebooks/mdurl"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/mdurl-0.1.2/mdurl-0.1.2.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "mpmath",
+    "version": "1.3.0",
+    "license_expression": null,
+    "license_metadata_summary": "BSD",
+    "project_urls": [
+      "Source, https://github.com/fredrik-johansson/mpmath",
+      "Tracker, https://github.com/fredrik-johansson/mpmath/issues",
+      "Documentation, http://mpmath.org/doc/current/"
+    ],
+    "home_page": "http://mpmath.org/",
+    "notice_files": [
+      "licenses/third-party/mpmath-1.3.0/mpmath-1.3.0.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "mss",
+    "version": "10.2.0",
+    "license_expression": null,
+    "license_metadata_summary": "MIT License\nCopyright (c) 2013-2026, Mickaël 'Tiger-222' Schoentgen\n\nPermission is hereby granted, free of charge, to any person obtaining a copy of this software and associated do",
+    "project_urls": [
+      "Homepage, https://github.com/BoboTiG/python-mss",
+      "Documentation, https://python-mss.readthedocs.io",
+      "Changelog, https://python-mss.readthedocs.io/latest/history.html",
+      "Source, https://github.com/BoboTiG/python-mss",
+      "Sponsor, https://github.com/sponsors/BoboTiG",
+      "Tracker, https://github.com/BoboTiG/python-mss/issues",
+      "Released Versions, https://github.com/BoboTiG/python-mss/releases"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/mss-10.2.0/mss-10.2.0.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "multivolumefile",
+    "version": "0.2.3",
+    "license_expression": null,
+    "license_metadata_summary": "LGPL-2.1+",
+    "project_urls": [],
+    "home_page": "https://github.com/miurahr/multivolume",
+    "notice_files": [
+      "licenses/third-party/multivolumefile-0.2.3/multivolumefile-0.2.3.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "networkx",
+    "version": "3.7",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://networkx.org/",
+      "Bug Tracker, https://github.com/networkx/networkx/issues",
+      "Documentation, https://networkx.org/documentation/stable/",
+      "Source Code, https://github.com/networkx/networkx"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/networkx-3.7/networkx-3.7.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "ninja",
+    "version": "1.13.2",
+    "license_expression": "Apache-2.0",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Bug Tracker, https://github.com/scikit-build/ninja-python-distributions/issues",
+      "Documentation, https://github.com/scikit-build/ninja-python-distributions#readme",
+      "Download, https://github.com/ninja-build/ninja/releases",
+      "Homepage, http://ninja-build.org/",
+      "Mailing list, https://groups.google.com/forum/#!forum/scikit-build",
+      "Source Code, https://github.com/scikit-build/ninja-python-distributions"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/ninja-1.13.2/ninja-1.13.2.dist-info/licenses/LICENSE_Apache_20"
+    ]
+  },
+  {
+    "name": "numpy",
+    "version": "2.5.4",
+    "license_expression": "BSD-3-Clause AND 0BSD AND MIT AND Zlib AND CC0-1.0",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "homepage, https://numpy.org",
+      "documentation, https://numpy.org/doc/",
+      "source, https://github.com/numpy/numpy",
+      "download, https://pypi.org/project/numpy/#files",
+      "tracker, https://github.com/numpy/numpy/issues",
+      "release notes, https://numpy.org/doc/stable/release"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/LICENSE.txt",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/_core/include/numpy/libdivide/LICENSE.txt",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/_core/src/common/pythoncapi-compat/COPYING",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/_core/src/highway/LICENSE",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/_core/src/npysort/x86-simd-sort/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/_core/src/umath/svml/LICENSE",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/fft/pocketfft/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/linalg/lapack_lite/LICENSE.txt",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/ma/LICENSE",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/random/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/random/src/distributions/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/random/src/mt19937/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/random/src/pcg64/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/random/src/philox/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/random/src/sfc64/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy-2.5.4.dist-info/licenses/numpy/random/src/splitmix64/LICENSE.md",
+      "licenses/third-party/numpy-2.5.4/numpy/_core/include/numpy/random/LICENSE.txt",
+      "licenses/third-party/numpy-2.5.4/numpy/ma/LICENSE",
+      "licenses/third-party/numpy-2.5.4/numpy/random/LICENSE.md"
+    ]
+  },
+  {
+    "name": "opencv-python-headless",
+    "version": "5.1.0.95",
+    "license_expression": null,
+    "license_metadata_summary": "Apache 2.0",
+    "project_urls": [],
+    "home_page": "https://github.com/opencv/opencv-python",
+    "notice_files": [
+      "licenses/third-party/opencv-python-headless-5.1.0.95/cv2/LICENSE-3RD-PARTY.txt",
+      "licenses/third-party/opencv-python-headless-5.1.0.95/cv2/LICENSE.txt",
+      "licenses/third-party/opencv-python-headless-5.1.0.95/opencv_python_headless-5.1.0.95.dist-info/LICENSE-3RD-PARTY.txt",
+      "licenses/third-party/opencv-python-headless-5.1.0.95/opencv_python_headless-5.1.0.95.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "packaging",
+    "version": "26.4",
+    "license_expression": "Apache-2.0 OR BSD-2-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Documentation, https://packaging.pypa.io/",
+      "Source, https://github.com/pypa/packaging"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/packaging-26.4/packaging-26.4.dist-info/licenses/LICENSE",
+      "licenses/third-party/packaging-26.4/packaging-26.4.dist-info/licenses/LICENSE.APACHE",
+      "licenses/third-party/packaging-26.4/packaging-26.4.dist-info/licenses/LICENSE.BSD"
+    ]
+  },
+  {
+    "name": "pefile",
+    "version": "2024.8.26",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [],
+    "home_page": "https://github.com/erocarrera/pefile",
+    "notice_files": [
+      "licenses/third-party/pefile-2024.8.26/pefile-2024.8.26.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "pillow",
+    "version": "13.0.0",
+    "license_expression": "MIT-CMU",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Release notes, https://pillow.readthedocs.io/en/stable/releasenotes/index.html",
+      "Changelog, https://github.com/python-pillow/Pillow/releases",
+      "Documentation, https://pillow.readthedocs.io",
+      "Funding, https://tidelift.com/lifter/search/pypi/pillow",
+      "Homepage, https://python-pillow.org",
+      "Mastodon, https://fosstodon.org/@pillow",
+      "Security, https://pillow.readthedocs.io/en/stable/handbook/security.html",
+      "Source, https://github.com/python-pillow/Pillow"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/pillow-13.0.0/pillow-13.0.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pip",
+    "version": "26.3",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://pip.pypa.io/en/stable/news/",
+      "Documentation, https://pip.pypa.io",
+      "Homepage, https://pip.pypa.io/",
+      "Source, https://github.com/pypa/pip"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/AUTHORS.txt",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/LICENSE.txt",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/cachecontrol/LICENSE.txt",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/certifi/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/distlib/LICENSE.txt",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/distro/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/idna/LICENSE.md",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/msgpack/COPYING",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/packaging/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.APACHE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/packaging/LICENSE.BSD",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/pkg_resources/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/platformdirs/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/pygments/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/pyproject_hooks/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/requests/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/resolvelib/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/rich/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/tomli/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/tomli_w/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/truststore/LICENSE",
+      "licenses/third-party/pip-26.3/pip-26.3.dist-info/licenses/src/pip/_vendor/urllib3/LICENSE.txt",
+      "licenses/third-party/pip-26.3/pip/_vendor/cachecontrol/LICENSE.txt",
+      "licenses/third-party/pip-26.3/pip/_vendor/certifi/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/distlib/LICENSE.txt",
+      "licenses/third-party/pip-26.3/pip/_vendor/distro/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/idna/LICENSE.md",
+      "licenses/third-party/pip-26.3/pip/_vendor/msgpack/COPYING",
+      "licenses/third-party/pip-26.3/pip/_vendor/packaging/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/packaging/LICENSE.APACHE",
+      "licenses/third-party/pip-26.3/pip/_vendor/packaging/LICENSE.BSD",
+      "licenses/third-party/pip-26.3/pip/_vendor/pkg_resources/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/platformdirs/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/pygments/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/pyproject_hooks/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/requests/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/resolvelib/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/rich/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/tomli/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/tomli_w/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/truststore/LICENSE",
+      "licenses/third-party/pip-26.3/pip/_vendor/urllib3/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "psutil",
+    "version": "7.2.2",
+    "license_expression": null,
+    "license_metadata_summary": "BSD-3-Clause",
+    "project_urls": [],
+    "home_page": "https://github.com/giampaolo/psutil",
+    "notice_files": [
+      "licenses/third-party/psutil-7.2.2/psutil-7.2.2.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "py7zr",
+    "version": "1.1.4",
+    "license_expression": "LGPL-2.1-or-later",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://py7zr.readthedocs.io/",
+      "Documentation, https://py7zr.readthedocs.io/en/stable/",
+      "Bug Tracker, https://github.com/miurahr/py7zr/issues",
+      "Source, https://github.com/miurahr/py7zr",
+      "Changelog, https://py7zr.readthedocs.io/en/latest/Changelog.html"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/py7zr-1.1.4/py7zr-1.1.4.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pybcj",
+    "version": "1.0.8",
+    "license_expression": "LGPL-2.1-or-later",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://pypi.org/project/pybcj",
+      "Bug Tracker, https://github.com/miurahr/pybcj/issues",
+      "Source, https://github.com/miurahr/pybcj",
+      "Changelog, https://github.com/miurahr/pybcj/blob/main/Changelog.rst"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/pybcj-1.0.8/pybcj-1.0.8.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pyclipper",
+    "version": "1.4.0",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [],
+    "home_page": "https://github.com/fonttools/pyclipper",
+    "notice_files": [
+      "licenses/third-party/pyclipper-1.4.0/pyclipper-1.4.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pycryptodomex",
+    "version": "3.24.2",
+    "license_expression": null,
+    "license_metadata_summary": "BSD, Public Domain",
+    "project_urls": [
+      "Source, https://github.com/Legrandin/pycryptodome/",
+      "Changelog, https://www.pycryptodome.org/src/changelog"
+    ],
+    "home_page": "https://www.pycryptodome.org",
+    "notice_files": [
+      "licenses/third-party/pycryptodomex-3.24.2/pycryptodomex-3.24.2.dist-info/AUTHORS.rst",
+      "licenses/third-party/pycryptodomex-3.24.2/pycryptodomex-3.24.2.dist-info/LICENSE.rst"
+    ]
+  },
+  {
+    "name": "pydantic",
+    "version": "2.14.4",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/pydantic/pydantic",
+      "Documentation, https://pydantic.dev/docs/validation/latest/get-started/",
+      "Funding, https://github.com/sponsors/samuelcolvin",
+      "Source, https://github.com/pydantic/pydantic",
+      "Changelog, https://pydantic.dev/docs/validation/latest/get-started/changelog/"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/pydantic-2.14.4/pydantic-2.14.4.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pydantic_core",
+    "version": "2.50.5",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Funding, https://github.com/sponsors/samuelcolvin",
+      "Homepage, https://github.com/pydantic",
+      "Source, https://github.com/pydantic/pydantic/tree/main/pydantic-core"
+    ],
+    "home_page": "https://github.com/pydantic/pydantic",
+    "notice_files": [
+      "licenses/third-party/pydantic_core-2.50.5/pydantic_core-2.50.5.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "Pygments",
+    "version": "2.21.0",
+    "license_expression": "BSD-2-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://pygments.org",
+      "Documentation, https://pygments.org/docs",
+      "Source, https://github.com/pygments/pygments",
+      "Bug Tracker, https://github.com/pygments/pygments/issues",
+      "Changelog, https://github.com/pygments/pygments/blob/master/CHANGES"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/Pygments-2.21.0/pygments-2.21.0.dist-info/licenses/AUTHORS",
+      "licenses/third-party/Pygments-2.21.0/pygments-2.21.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pyinstaller",
+    "version": "6.22.3",
+    "license_expression": null,
+    "license_metadata_summary": "GPLv2-or-later with a special exception which allows to use PyInstaller to build and distribute non-free programs (including commercial ones)",
+    "project_urls": [
+      "Homepage, https://pyinstaller.org",
+      "Documentation, https://pyinstaller.org",
+      "Source Code, https://github.com/pyinstaller/pyinstaller",
+      "Release Notes, https://pyinstaller.org/en/stable/CHANGES.html"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/pyinstaller-6.22.3/pyinstaller-6.22.3.dist-info/licenses/COPYING.txt"
+    ]
+  },
+  {
+    "name": "pyinstaller-hooks-contrib",
+    "version": "2026.10",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [],
+    "home_page": "https://github.com/pyinstaller/pyinstaller-hooks-contrib",
+    "notice_files": [
+      "licenses/third-party/pyinstaller-hooks-contrib-2026.10/pyinstaller_hooks_contrib-2026.10.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "pyperclip",
+    "version": "1.11.0",
+    "license_expression": null,
+    "license_metadata_summary": "BSD",
+    "project_urls": [
+      "Homepage, https://github.com/asweigart/pyperclip"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/pyperclip-1.11.0/pyperclip-1.11.0.dist-info/licenses/AUTHORS.txt",
+      "licenses/third-party/pyperclip-1.11.0/pyperclip-1.11.0.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "pyppmd",
+    "version": "1.3.2",
+    "license_expression": null,
+    "license_metadata_summary": "LGPL-2.1-or-later",
+    "project_urls": [
+      "Source, https://github.com/miurahr/pyppmd",
+      "Homepage, https://pyppmd.readthedocs.io/",
+      "Documentation, https://pyppmd.readthedocs.io/en/stable/",
+      "Bug Tracker, https://github.com/miurahr/pyppmd/issues",
+      "Changelog, https://pyppmd.readthedocs.io/en/latest/changelog.html"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/pyppmd-1.3.2/pyppmd-1.3.2.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "PyQt6",
+    "version": "6.12.1",
+    "license_expression": "GPL-3.0-only",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "homepage, https://www.riverbankcomputing.com/software/pyqt/"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/PyQt6-6.12.1/pyqt6-6.12.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "PyQt6-Qt6",
+    "version": "6.12.1",
+    "license_expression": null,
+    "license_metadata_summary": "LGPL v3",
+    "project_urls": [],
+    "home_page": "https://www.riverbankcomputing.com/software/pyqt/",
+    "notice_files": [
+      "licenses/third-party/PyQt6-Qt6-6.12.1/pyqt6_qt6-6.12.1.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "PyQt6_sip",
+    "version": "13.13.1",
+    "license_expression": null,
+    "license_metadata_summary": "BSD-2-Clause",
+    "project_urls": [],
+    "home_page": "https://github.com/Python-SIP/sip",
+    "notice_files": [
+      "licenses/third-party/PyQt6_sip-13.13.1/pyqt6_sip-13.13.1.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "python-bidi",
+    "version": "0.6.12",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://github.com/MeirKriheli/python-bidi/blob/master/CHANGELOG.rst",
+      "Documentation, https://python-bidi.readthedocs.io/en/latest/",
+      "Homepage, https://github.com/MeirKriheli/python-bidi",
+      "Issues, https://github.com/MeirKriheli/python-bidi/issues",
+      "Repository, https://github.com/MeirKriheli/python-bidi"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/python-bidi-0.6.12/python_bidi-0.6.12.dist-info/licenses/AUTHORS.rst",
+      "licenses/third-party/python-bidi-0.6.12/python_bidi-0.6.12.dist-info/licenses/COPYING",
+      "licenses/third-party/python-bidi-0.6.12/python_bidi-0.6.12.dist-info/licenses/COPYING.LESSER",
+      "licenses/third-party/python-bidi-0.6.12/python_bidi-0.6.12.dist-info/licenses/LICENSE-THIRD-PARTY.yml"
+    ]
+  },
+  {
+    "name": "pywin32-ctypes",
+    "version": "0.2.3",
+    "license_expression": null,
+    "license_metadata_summary": "BSD-3-Clause",
+    "project_urls": [],
+    "home_page": "https://github.com/enthought/pywin32-ctypes",
+    "notice_files": [
+      "licenses/third-party/pywin32-ctypes-0.2.3/pywin32_ctypes-0.2.3.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "PyYAML",
+    "version": "6.0.4",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [
+      "Bug Tracker, https://github.com/yaml/pyyaml/issues",
+      "CI, https://github.com/yaml/pyyaml/actions",
+      "Documentation, https://pyyaml.org/wiki/PyYAMLDocumentation",
+      "Mailing lists, http://lists.sourceforge.net/lists/listinfo/yaml-core",
+      "Source Code, https://github.com/yaml/pyyaml"
+    ],
+    "home_page": "https://pyyaml.org/",
+    "notice_files": [
+      "licenses/third-party/PyYAML-6.0.4/pyyaml-6.0.4.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "regex",
+    "version": "2026.12.2",
+    "license_expression": "Apache-2.0 AND CNRI-Python",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/mrabarnett/mrab-regex"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/regex-2026.12.2/regex-2026.12.2.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "requests",
+    "version": "2.34.2",
+    "license_expression": null,
+    "license_metadata_summary": "Apache-2.0",
+    "project_urls": [
+      "Documentation, https://requests.readthedocs.io",
+      "Source, https://github.com/psf/requests"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/requests-2.34.2/requests-2.34.2.dist-info/licenses/LICENSE",
+      "licenses/third-party/requests-2.34.2/requests-2.34.2.dist-info/licenses/NOTICE"
+    ]
+  },
+  {
+    "name": "rich",
+    "version": "15.0.0",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [
+      "Documentation, https://rich.readthedocs.io/en/latest/",
+      "Homepage, https://github.com/Textualize/rich"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/rich-15.0.0/rich-15.0.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "safetensors",
+    "version": "0.8.0",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/huggingface/safetensors",
+      "Source, https://github.com/huggingface/safetensors"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/safetensors-0.8.0/safetensors-0.8.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "scikit-image",
+    "version": "0.26.0",
+    "license_expression": null,
+    "license_metadata_summary": "Files: *\n Copyright: 2009-2022 the scikit-image team\n License: BSD-3-Clause\n\n Files: doc/source/themes/scikit-image/layout.html\n Copyright: 2007-2010 the Sphinx team\n License: BSD-",
+    "project_urls": [
+      "homepage, https://scikit-image.org",
+      "documentation, https://scikit-image.org/docs/stable",
+      "source, https://github.com/scikit-image/scikit-image",
+      "download, https://pypi.org/project/scikit-image/#files",
+      "tracker, https://github.com/scikit-image/scikit-image/issues"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/scikit-image-0.26.0/scikit_image-0.26.0.dist-info/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "scipy",
+    "version": "1.18.1",
+    "license_expression": null,
+    "license_metadata_summary": "Copyright (c) 2001-2002 Enthought, Inc. 2003, SciPy Developers.\n All rights reserved.\n\n Redistribution and use in source and binary forms, with or without\n modification, are permit",
+    "project_urls": [
+      "homepage, https://scipy.org/",
+      "documentation, https://docs.scipy.org/doc/scipy/",
+      "source, https://github.com/scipy/scipy",
+      "download, https://github.com/scipy/scipy/releases",
+      "tracker, https://github.com/scipy/scipy/issues"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/scipy-1.18.1/scipy-1.18.1.dist-info/LICENSE.txt",
+      "licenses/third-party/scipy-1.18.1/scipy/_lib/_uarray/LICENSE",
+      "licenses/third-party/scipy-1.18.1/scipy/fft/_duccfft/LICENSE.md",
+      "licenses/third-party/scipy-1.18.1/scipy/integrate/LICENSE_DOP",
+      "licenses/third-party/scipy-1.18.1/scipy/spatial/qhull_src/COPYING_QHULL.txt"
+    ]
+  },
+  {
+    "name": "setuptools",
+    "version": "78.1.0",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Source, https://github.com/pypa/setuptools",
+      "Documentation, https://setuptools.pypa.io/",
+      "Changelog, https://setuptools.pypa.io/en/stable/history.html"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/setuptools-78.1.0/setuptools-78.1.0.dist-info/licenses/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/autocommand-2.2.2.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/backports.tarfile-1.2.0.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/importlib_metadata-8.0.0.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/inflect-7.3.1.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/jaraco.collections-5.1.0.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/jaraco.context-5.3.0.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/jaraco.functools-4.0.1.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/jaraco.text-3.12.1.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/more_itertools-10.3.0.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/packaging-24.2.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/packaging-24.2.dist-info/LICENSE.APACHE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/packaging-24.2.dist-info/LICENSE.BSD",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/platformdirs-4.2.2.dist-info/licenses/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/tomli-2.0.1.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/typeguard-4.3.0.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/typing_extensions-4.12.2.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/wheel-0.45.1.dist-info/LICENSE.txt",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/wheel/vendored/packaging/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/wheel/vendored/packaging/LICENSE.APACHE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/wheel/vendored/packaging/LICENSE.BSD",
+      "licenses/third-party/setuptools-78.1.0/setuptools/_vendor/zipp-3.19.2.dist-info/LICENSE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/config/NOTICE",
+      "licenses/third-party/setuptools-78.1.0/setuptools/config/_validate_pyproject/NOTICE"
+    ]
+  },
+  {
+    "name": "shapely",
+    "version": "2.2.0",
+    "license_expression": "BSD-3-Clause",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Documentation, https://shapely.readthedocs.io/",
+      "Repository, https://github.com/shapely/shapely"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/shapely-2.2.0/shapely-2.2.0.dist-info/licenses/LICENSE.txt",
+      "licenses/third-party/shapely-2.2.0/shapely-2.2.0.dist-info/licenses/LICENSE_GEOS",
+      "licenses/third-party/shapely-2.2.0/shapely-2.2.0.dist-info/licenses/LICENSE_win32"
+    ]
+  },
+  {
+    "name": "shellingham",
+    "version": "1.5.4",
+    "license_expression": null,
+    "license_metadata_summary": "ISC License",
+    "project_urls": [],
+    "home_page": "https://github.com/sarugaku/shellingham",
+    "notice_files": [
+      "licenses/third-party/shellingham-1.5.4/shellingham-1.5.4.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "sympy",
+    "version": "1.14.0",
+    "license_expression": null,
+    "license_metadata_summary": "BSD",
+    "project_urls": [
+      "Source, https://github.com/sympy/sympy"
+    ],
+    "home_page": "https://sympy.org",
+    "notice_files": [
+      "licenses/third-party/sympy-1.14.0/sympy-1.14.0.dist-info/licenses/AUTHORS",
+      "licenses/third-party/sympy-1.14.0/sympy-1.14.0.dist-info/licenses/LICENSE",
+      "licenses/third-party/sympy-1.14.0/sympy/parsing/latex/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "termcolor",
+    "version": "3.3.0",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://github.com/termcolor/termcolor/releases",
+      "Homepage, https://github.com/termcolor/termcolor",
+      "Source, https://github.com/termcolor/termcolor"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/termcolor-3.3.0/termcolor-3.3.0.dist-info/licenses/COPYING.txt"
+    ]
+  },
+  {
+    "name": "texttable",
+    "version": "1.7.4",
+    "license_expression": null,
+    "license_metadata_summary": "MIT",
+    "project_urls": [],
+    "home_page": "https://github.com/foutaise/texttable/",
+    "notice_files": [
+      "licenses/third-party/texttable-1.7.4/texttable-1.7.4.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "tifffile",
+    "version": "2026.11.26",
+    "license_expression": null,
+    "license_metadata_summary": "BSD-3-Clause",
+    "project_urls": [
+      "Bug Tracker, https://github.com/cgohlke/tifffile/issues",
+      "Source Code, https://github.com/cgohlke/tifffile",
+      "Documentation, https://www.cgohlke.com/docs/tifffile/"
+    ],
+    "home_page": "https://www.cgohlke.com",
+    "notice_files": [
+      "licenses/third-party/tifffile-2026.11.26/tifffile-2026.11.26.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "tokenizers",
+    "version": "0.23.3",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/huggingface/tokenizers",
+      "Source, https://github.com/huggingface/tokenizers"
+    ],
+    "home_page": null,
+    "notice_files": []
+  },
+  {
+    "name": "tomlkit",
+    "version": "0.15.3",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://github.com/python-poetry/tomlkit/blob/master/CHANGELOG.md",
+      "Homepage, https://github.com/python-poetry/tomlkit",
+      "Repository, https://github.com/python-poetry/tomlkit"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/tomlkit-0.15.3/tomlkit-0.15.3.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "torch",
+    "version": "2.14.1+cu126",
+    "license_expression": "Apache-2.0 AND Apache-2.0 WITH LLVM-exception AND BSD-2-Clause AND BSD-3-Clause AND BSL-1.0 AND MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://pytorch.org",
+      "Repository, https://github.com/pytorch/pytorch",
+      "Documentation, https://pytorch.org/docs",
+      "Issue Tracker, https://github.com/pytorch/pytorch/issues",
+      "Forum, https://discuss.pytorch.org"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/FP16/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/FXdiv/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/NNPACK/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/NVTX/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/NVTX/docs/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/NVTX/python/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/NVTX/rust/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/NVTX/tools/docs/github-markdown-css/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/VulkanMemoryAllocator/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/XNNPACK/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/aiter/3rdparty/composable_kernel/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/aiter/3rdparty/composable_kernel/docs/LICENSE.rst",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/aiter/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/benchmark/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/composable_kernel/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/composable_kernel/docs/LICENSE.rst",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/cpp-httplib/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/cpuinfo/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/cpuinfo/deps/clog/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/cudnn_frontend/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/cutlass/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/cutlass/python/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/external/composable_kernel/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/external/composable_kernel/docs/LICENSE.rst",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/external/cpuinfo/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/external/cpuinfo/deps/clog/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/external/cutlass/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/external/cutlass/python/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/external/googletest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/external/hipify_torch/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/fbgemm_gpu/docs/src/general/LICENSE.rst",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/fbgemm_gpu/experimental/hstu/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/fbgemm_gpu/src/quantize_ops/mx/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fbgemm/fbgemm_gpu/test/quantize/mx/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/csrc/composable_kernel/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/csrc/composable_kernel/docs/LICENSE.rst",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/csrc/cutlass/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/csrc/cutlass/python/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/flash_attn/cute/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/third_party/aiter/3rdparty/composable_kernel/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/third_party/aiter/3rdparty/composable_kernel/docs/LICENSE.rst",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flash-attention/third_party/aiter/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flatbuffers/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flatbuffers/dart/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/flatbuffers/swift/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/fmt/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/gemmlowp/gemmlowp/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/gloo/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/googletest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/ideep/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/ideep/mkl-dnn/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/ideep/mkl-dnn/third_party/gtest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/ideep/mkl-dnn/third_party/opencl/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/kineto/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/kineto/libkineto/third_party/dynolog_headers/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/kineto/libkineto/third_party/fmt/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/kineto/libkineto/third_party/googletest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/llvm-openmp/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mimalloc/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/miniz-3.0.2/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mslk/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mslk/external/composable_kernel/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mslk/external/composable_kernel/docs/LICENSE.rst",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mslk/external/cutlass/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mslk/external/cutlass/python/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mslk/external/googletest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mslk/external/hipify_torch/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/mslk/mslk/attention/flash_attn/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/onnx/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/onnx/third_party/pybind11/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/perfetto/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/protobuf/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/protobuf/third_party/benchmark/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/protobuf/third_party/googletest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/protobuf/third_party/googletest/googlemock/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/protobuf/third_party/googletest/googlemock/scripts/generator/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/protobuf/third_party/googletest/googletest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/protobuf/third_party/utf8_range/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/psimd/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/pthreadpool/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/pybind11/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/python-peachpy/LICENSE.rst",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/sleef/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/third_party/googletest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/third_party/googletest/googlemock/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/third_party/googletest/googlemock/scripts/generator/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/third_party/googletest/googletest/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/third_party/libnop/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/third_party/libuv/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/third_party/pybind11/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch-2.14.1+cu126.dist-info/licenses/third_party/tensorpipe/third_party/pybind11/tools/clang/LICENSE.txt",
+      "licenses/third-party/torch-2.14.1+cu126/torch/_vendor/packaging/LICENSE",
+      "licenses/third-party/torch-2.14.1+cu126/torch/_vendor/packaging/LICENSE.APACHE",
+      "licenses/third-party/torch-2.14.1+cu126/torch/_vendor/packaging/LICENSE.BSD",
+      "licenses/third-party/torch-2.14.1+cu126/torch/_vendor/quack/LICENSE"
+    ]
+  },
+  {
+    "name": "torchvision",
+    "version": "0.29.1+cu126",
+    "license_expression": null,
+    "license_metadata_summary": "BSD",
+    "project_urls": [],
+    "home_page": "https://github.com/pytorch/vision",
+    "notice_files": [
+      "licenses/third-party/torchvision-0.29.1+cu126/torchvision-0.29.1+cu126.dist-info/LICENSE",
+      "licenses/third-party/torchvision-0.29.1+cu126/torchvision-0.29.1+cu126.dist-info/LICENSE"
+    ]
+  },
+  {
+    "name": "tqdm",
+    "version": "4.70.1",
+    "license_expression": null,
+    "license_metadata_summary": "MPL-2.0 AND MIT",
+    "project_urls": [
+      "homepage, https://tqdm.github.io",
+      "repository, https://github.com/tqdm/tqdm",
+      "changelog, https://tqdm.github.io/releases",
+      "wiki, https://github.com/tqdm/tqdm/wiki"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/tqdm-4.70.1/tqdm-4.70.1.dist-info/licenses/LICENCE"
+    ]
+  },
+  {
+    "name": "transformers",
+    "version": "5.26.0",
+    "license_expression": null,
+    "license_metadata_summary": "Apache 2.0 License",
+    "project_urls": [],
+    "home_page": "https://github.com/huggingface/transformers",
+    "notice_files": [
+      "licenses/third-party/transformers-5.26.0/transformers-5.26.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "truststore",
+    "version": "0.10.5",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Documentation, https://truststore.readthedocs.io",
+      "Source, https://github.com/sethmlarson/truststore"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/truststore-0.10.5/truststore-0.10.5.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "typer",
+    "version": "0.29.3",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/fastapi/typer",
+      "Documentation, https://typer.tiangolo.com",
+      "Repository, https://github.com/fastapi/typer",
+      "Issues, https://github.com/fastapi/typer/issues",
+      "Changelog, https://typer.tiangolo.com/release-notes/"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/typer-0.29.3/typer-0.29.3.dist-info/licenses/LICENSE",
+      "licenses/third-party/typer-0.29.3/typer/_click/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "typing-inspection",
+    "version": "0.4.5",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Homepage, https://github.com/pydantic/typing-inspection",
+      "Documentation, https://pydantic.github.io/typing-inspection/dev/",
+      "Source, https://github.com/pydantic/typing-inspection",
+      "Changelog, https://github.com/pydantic/typing-inspection/blob/main/HISTORY.md"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/typing-inspection-0.4.5/typing_inspection-0.4.5.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "typing_extensions",
+    "version": "4.16.0",
+    "license_expression": "PSF-2.0",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Bug Tracker, https://github.com/python/typing_extensions/issues",
+      "Changes, https://github.com/python/typing_extensions/blob/main/CHANGELOG.md",
+      "Documentation, https://typing-extensions.readthedocs.io/",
+      "Home, https://github.com/python/typing_extensions",
+      "Q & A, https://github.com/python/typing/discussions",
+      "Repository, https://github.com/python/typing_extensions"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/typing_extensions-4.16.0/typing_extensions-4.16.0.dist-info/licenses/LICENSE"
+    ]
+  },
+  {
+    "name": "unidic-lite",
+    "version": "1.0.8",
+    "license_expression": null,
+    "license_metadata_summary": "",
+    "project_urls": [],
+    "home_page": "https://github.com/polm/unidic-lite",
+    "notice_files": [
+      "licenses/third-party/unidic-lite-1.0.8/unidic_lite-1.0.8.dist-info/licenses/LICENSE",
+      "licenses/third-party/unidic-lite-1.0.8/unidic_lite-1.0.8.dist-info/licenses/LICENSE.unidic",
+      "licenses/third-party/unidic-lite-1.0.8/unidic_lite/dicdir/AUTHORS",
+      "licenses/third-party/unidic-lite-1.0.8/unidic_lite/dicdir/COPYING"
+    ]
+  },
+  {
+    "name": "urllib3",
+    "version": "2.8.0",
+    "license_expression": "MIT",
+    "license_metadata_summary": "",
+    "project_urls": [
+      "Changelog, https://github.com/urllib3/urllib3/blob/main/CHANGES.rst",
+      "Documentation, https://urllib3.readthedocs.io",
+      "Code, https://github.com/urllib3/urllib3",
+      "Issue tracker, https://github.com/urllib3/urllib3/issues",
+      "Security policy, https://urllib3.readthedocs.io/en/latest/security.html"
+    ],
+    "home_page": null,
+    "notice_files": [
+      "licenses/third-party/urllib3-2.8.0/urllib3-2.8.0.dist-info/licenses/LICENSE.txt"
+    ]
+  },
+  {
+    "name": "win32_setctime",
+    "version": "1.2.1",
+    "license_expression": null,
+    "license_metadata_summary": "MIT license",
+    "project_urls": [],
+    "home_page": "https://github.com/Delgan/win32-setctime",
+    "notice_files": [
+      "licenses/third-party/win32_setctime-1.2.1/win32_setctime-1.2.1.dist-info/licenses/LICENSE"
+    ]
+  }
+]

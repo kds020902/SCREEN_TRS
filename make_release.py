@@ -27,9 +27,11 @@ def main():
     version = sys.argv[1] if len(sys.argv) > 1 else "dev"
     if not (APP / "ScreenTranslator.exe").exists():
         raise SystemExit("dist\\ScreenTranslator\\ScreenTranslator.exe 이 없습니다. 먼저 build_exe.py 를 실행하세요.")
-    for extra in (ROOT / "docs" / "사용법.txt", ROOT / "LICENSE"):
+    for extra in (ROOT / "docs" / "사용법.txt", ROOT / "LICENSE", ROOT / "THIRD_PARTY_NOTICES.md"):
         if extra.exists():
             shutil.copy2(extra, APP / extra.name)
+    if (ROOT / "licenses").exists():          # third-party license texts (Codex: collect_licenses.py)
+        shutil.copytree(ROOT / "licenses", APP / "licenses", dirs_exist_ok=True)
     OUT.mkdir(exist_ok=True)
     base = OUT / f"ScreenTranslator-{version}-win64.7z"
     for old in OUT.glob(base.name + ".*"):
