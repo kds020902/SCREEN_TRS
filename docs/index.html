@@ -312,21 +312,18 @@
         </div>
         <div class="card">
           <div class="step-num">2</div>
-          <h3>DeepL 무료 API 키 등록</h3>
+          <h3>앱에서 DeepL 키 설정</h3>
           <p>
-            <a href="https://www.deepl.com/ko/pro-api" target="_blank" rel="noopener">DeepL API Free</a>에서
-            개인 키를 발급받아 Windows 환경변수 <code>DEEPL_API_KEY</code>에 등록합니다.
+            <code>ScreenTranslator.exe</code>를 실행하고 제어판의 <strong>[DeepL 키 설정]</strong> 버튼에서
+            <a href="https://www.deepl.com/ko/pro-api" target="_blank" rel="noopener">DeepL API Free</a> 키를 입력합니다.
+            저장 시 키 유효성과 이번 달 사용량을 자동 확인합니다.
           </p>
-          <div class="code-box">
-            <span id="ps-cmd">[Environment]::SetEnvironmentVariable("DEEPL_API_KEY","내_키","User")</span>
-            <button class="copy-btn" type="button" onclick="copyCmd()">복사</button>
-          </div>
         </div>
         <div class="card">
           <div class="step-num">3</div>
-          <h3>실행 후 F8 드래그</h3>
+          <h3>F8 드래그로 실시간 번역</h3>
           <p>
-            <code>ScreenTranslator.exe</code>를 실행하고 <kbd>F8</kbd>을 눌러
+            원문 언어를 고른 뒤 <kbd>F8</kbd>을 눌러
             자막·말풍선 영역을 드래그하면 글자가 바뀔 때마다 자동으로 번역됩니다.
           </p>
         </div>
@@ -371,7 +368,7 @@
           </tr>
           <tr>
             <td><kbd>F11</kbd></td>
-            <td>오버레이 자막 창 숨기기 / 보이기</td>
+            <td>오버레이 자막 창 숨기기 / 보이기 <em>(감시는 계속되므로 중지는 F10 사용)</em></td>
           </tr>
           <tr>
             <td><strong>권장 환경</strong></td>
@@ -385,7 +382,7 @@
       <div class="notice">
         <strong>사용 전 꼭 확인하세요</strong>
         <ul>
-          <li><strong>API 키 보안:</strong> <code>DEEPL_API_KEY</code>는 본인 PC 환경변수에만 저장하며, 남에게 공유하지 마세요.</li>
+          <li><strong>API 키 보안 (DPAPI 암호화):</strong> 앱에서 입력한 키는 <code>deepl_key.bin</code>에 Windows DPAPI로 암호화되어 <strong>이 PC의 현재 Windows 사용자만</strong> 풀 수 있습니다. (선택 사항·고급: 환경변수 <code>DEEPL_API_KEY</code>도 지원하며 앱 설정 키가 우선 적용됩니다.)</li>
           <li><strong>Windows SmartScreen:</strong> 개인 빌드 미서명 실행 파일이라 경고가 뜰 수 있습니다. <em>추가 정보 → 실행</em>으로 실행하세요.</li>
           <li><strong>DRM 영상:</strong> 넷플릭스·라프텔 등에서 화면이 검게 나오면 브라우저 설정에서 <em>하드웨어 가속</em>을 끄고 재시작하세요.</li>
         </ul>
@@ -397,16 +394,5 @@
       <a href="https://github.com/kds020902/SCREEN_TRS">GitHub 저장소</a>에서 확인할 수 있습니다.
     </footer>
   </div>
-
-  <script>
-    function copyCmd() {
-      const text = document.getElementById('ps-cmd').textContent;
-      navigator.clipboard.writeText(text).then(() => {
-        const btn = document.querySelector('.copy-btn');
-        btn.textContent = '복사됨';
-        setTimeout(() => (btn.textContent = '복사'), 1500);
-      });
-    }
-  </script>
 </body>
 </html>
