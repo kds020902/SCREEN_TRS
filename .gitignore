@@ -3,3 +3,5 @@ cache/
 settings.json
 install.log
 __pycache__/
+build/
+dist/

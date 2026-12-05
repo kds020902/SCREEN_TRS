@@ -7,7 +7,10 @@ import os
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+import sys
+
+# Next to the .exe when packaged (PyInstaller), else the project folder: models, caches and settings stay there (D:).
+ROOT = Path(sys.executable).resolve().parent if getattr(sys, "frozen", False) else Path(__file__).resolve().parents[1]
 CACHE = ROOT / "cache"
 SETTINGS = ROOT / "settings.json"
 
