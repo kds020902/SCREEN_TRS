@@ -3,11 +3,13 @@
 Output: dist\ScreenTranslator\ScreenTranslator.exe (one folder, not one file: torch + CUDA are several GB and a
 one-file exe would unpack them to a temp folder on every start). The project's downloaded models (cache\) are copied next to the exe.
 """
+import importlib.util
 import subprocess
 import sys
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
+TV = Path(importlib.util.find_spec("torchvision").origin).parent   # torchvision package folder in .venv
 args = [
     sys.executable, "-m", "PyInstaller", "--noconfirm", "--clean", "--windowed",
     "--name", "ScreenTranslator",
@@ -16,6 +18,9 @@ args = [
     "--collect-data", "transformers", "--copy-metadata", "transformers", "--copy-metadata", "tokenizers",
     "--copy-metadata", "huggingface-hub", "--copy-metadata", "safetensors", "--copy-metadata", "torch",
     "--hidden-import", "PyQt6.sip",
+    "--collect-binaries", "torchvision",          # its DLLs; the ops library _C_stable.pyd is added below
+    *[a for f in ("_C_stable.pyd", "image_stable.pyd")      # nms etc.: PyInstaller does not pick these up
+      for a in ("--add-binary", f"{TV / f};torchvision")],
     str(ROOT / "run.py"),
 ]
 code = subprocess.call(args, cwd=ROOT)
