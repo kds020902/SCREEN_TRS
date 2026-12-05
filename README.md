@@ -13,8 +13,8 @@
 GitHub Pages 주소는 `https://kds020902.github.io/SCREEN_TRS/`이며 Pages 배포가 활성화되어야 열립니다. 실행 파일은 소스의 **Code → Download ZIP**과 별도로 배포됩니다.
 
 1. 배포용 압축을 풀고 `ScreenTranslator` **폴더 전체**를 보관합니다. `ScreenTranslator.exe`만 떼어 옮기면 실행되지 않습니다.
-2. 본인의 **DeepL API 키**를 Windows 사용자 환경변수 `DEEPL_API_KEY`에 등록합니다.
-3. 프로그램을 새로 실행하고 OCR 모델 준비가 끝날 때까지 기다립니다.
+2. 프로그램을 실행하고 제어판의 **「DeepL 키 설정」**에서 본인의 API 키를 입력합니다.
+3. 확인을 눌러 키를 확인·저장하고, OCR 모델 준비가 끝나면 다음 단계로 진행합니다.
 4. 원문 언어를 고른 뒤 **「영역 지정 후 지속 번역」 또는 F8**을 누릅니다.
 5. 한 모니터 안에서 자막 띠나 말풍선을 드래그합니다. 이후 같은 영역에서 글자가 바뀌면 다시 인식·번역합니다.
 
@@ -50,13 +50,18 @@ GitHub Pages 주소는 `https://kds020902.github.io/SCREEN_TRS/`이며 Pages 배
 
 ## DeepL API 설정
 
-DeepL 웹 번역기 로그인만으로 설정되는 것은 아닙니다. **DeepL API 계정의 키**가 필요합니다. [공식 시작 안내](https://developers.deepl.com/docs/getting-started/quickstart)와 [키·인증 안내](https://developers.deepl.com/docs/getting-started/auth)를 참고하세요.
+DeepL 웹 번역기 로그인만으로 설정되는 것은 아닙니다. **DeepL API 계정의 키**가 필요합니다. [공식 시작 안내](https://developers.deepl.com/docs/getting-started/quickstart) · [키·인증 안내](https://developers.deepl.com/docs/getting-started/auth)
 
-1. Windows 시작 메뉴에서 **「계정의 환경 변수 편집」**을 엽니다.
-2. **사용자 변수 → 새로 만들기**에서 이름은 `DEEPL_API_KEY`, 값은 본인의 API 키로 입력합니다.
-3. 프로그램을 종료하고 다시 실행합니다. 터미널에서 실행한다면 새 터미널을 엽니다. 그래도 반영되지 않으면 Windows 로그아웃·로그인 후 실행합니다.
+1. 제어판의 **「DeepL 키 설정」**을 누르고 마스킹된 입력 칸에 본인의 API 키를 붙여넣습니다.
+2. **확인**을 누르면 DeepL 사용량을 조회해 키를 확인합니다. 확인에 실패하면 입력한 새 키는 저장하지 않고 기존 키를 유지합니다.
+3. 확인에 성공하면 키를 암호화해 저장하며, 사용량 정보가 제공되는 경우 함께 표시합니다. 변경은 앱 재시작 없이 다음 새 번역 요청부터 적용됩니다.
+4. 변경하려면 같은 버튼에서 새 키를 입력합니다. **빈칸으로 확인하면 앱 저장 키를 삭제**하며, 취소하면 변경하지 않습니다.
 
-키를 GitHub·이슈·채팅·배포 압축에 넣지 마세요. 키 상태 배지는 **환경변수에 값이 있는지**만 확인하며, 유효성·잔여 한도·번역 성공을 보증하지 않습니다. 사용량과 요금은 본인의 DeepL API 계약을 따릅니다.
+키는 실행 파일 옆의 `deepl_key.bin`에 **Windows DPAPI의 현재 사용자 범위로 암호화**해 저장합니다. 일반적으로 저장한 PC의 동일 Windows 사용자로 복호화할 수 있습니다. 다른 PC·계정에서는 키를 다시 입력하고, 암호화 파일도 다른 사람에게 보내지 마세요. 정확한 보호 범위와 로밍 환경의 예외는 [Microsoft DPAPI 설명](https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata)을 참고하세요.
+
+**선택 사항(고급):** 환경변수 `DEEPL_API_KEY`도 지원합니다. **복호화 가능한 앱 저장 키 → 환경변수** 순서로 사용합니다. 앱 키를 지워도 환경변수가 남아 있으면 그 키를 사용하므로, 감시 중지는 F10으로 조작하세요. 환경변수 변경은 앱·터미널을 새로 실행해야 반영됩니다.
+
+키 배지는 사용 가능한 키의 출처를 표시하며, 시작할 때마다 DeepL 인증을 수행하지는 않습니다. 저장 시의 **사용량 조회 성공과 실제 번역 성공은 별도**입니다. 키와 `deepl_key.bin`을 GitHub·이슈·채팅·배포 압축에 넣지 마세요. 사용량과 요금은 본인의 DeepL API 계약을 따릅니다.
 
 ## 실행 환경과 저장 위치
 
@@ -69,6 +74,7 @@ DeepL 웹 번역기 로그인만으로 설정되는 것은 아닙니다. **DeepL
 |---|---|
 | 실행 파일 옆의 `cache/` | 배포본 OCR 모델과 캐시 |
 | 실행 파일 옆의 `settings.json` | 언어, 영역 좌표, 자막 창 위치·스타일 등 설정 |
+| 실행 파일 옆의 `deepl_key.bin` | 앱 저장 키의 DPAPI 암호화 파일; 공유·배포에서 제외 |
 | 소스 실행 시 프로젝트의 `cache/`, `settings.json` | 개발 실행의 모델·설정 |
 
 이미 설정된 `HF_HOME`·`TORCH_HOME` 환경변수는 해당 라이브러리의 저장 위치를 바꿀 수 있습니다. Windows·GPU 드라이버 자체 캐시까지 이 프로그램이 제어하지는 않습니다.
@@ -122,7 +128,7 @@ py -3.13 -m venv .venv
 .\.venv\Scripts\python.exe make_release.py v0.1.0
 ```
 
-빌드는 `dist/ScreenTranslator/`와 모델 복사본을 만듭니다. 배포 전에는 [다운로드 안내](docs/DOWNLOAD.md)에 따라 라이선스·사용 안내·개인 설정 제외 등을 확인하고, **프로그램 버전의 소스와 배포본을 함께 연결**하세요.
+빌드는 `dist/ScreenTranslator/`와 모델 복사본을 만듭니다. 배포 전에는 [다운로드 안내](docs/DOWNLOAD.md)에 따라 라이선스·사용 안내와 개인 `settings.json`·`deepl_key.bin` 제외를 확인하고, **프로그램 버전의 소스와 배포본을 함께 연결**하세요.
 
 분할 압축 결과와 `SHA256SUMS.txt`는 `release/`에 만들어집니다. 버전 인자는 배포자가 정하는 값이며, 위 명령이 GitHub에 업로드하거나 릴리스를 게시하지는 않습니다. 배포 폴더에는 해당 버전의 LICENSE·외부 구성요소 고지·오프라인 사용 안내가 함께 있어야 합니다.
 
@@ -136,6 +142,7 @@ py -3.13 -m venv .venv
 | `st/region.py`, `st/coordinates.py`, `st/winapi.py` | 영역 선택, 물리 좌표와 Windows API 처리 |
 | `st/engines.py`, `st/worker.py` | 캡처·OCR·번역과 백그라운드 지속 감시 |
 | `st/config.py` | 모델·설정 경로 |
+| `st/secret.py` | 앱에서 입력한 DeepL 키의 DPAPI 암호화 저장·읽기·삭제 |
 | `build_exe.py`, `make_release.py` | exe 빌드·분할 압축·해시 생성 |
 | `docs/index.html`, `docs/DOWNLOAD.md`, `docs/사용법.txt` | 다운로드 페이지·상세 안내·배포본 오프라인 안내 |
 | `tests/` | 좌표·worker·GUI·OCR 확인 코드 |

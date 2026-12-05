@@ -34,15 +34,22 @@ Get-FileHash -Algorithm SHA256 .\ScreenTranslator-v0.1.0-win64.7z.001
 
 기본 모델·설정은 실행 파일 옆 `cache/`, `settings.json`을 사용합니다. 기존 `HF_HOME`·`TORCH_HOME` 환경변수가 저장 위치를 바꿀 수 있고, Windows·드라이버 자체 캐시까지 이 프로그램이 제어하지는 않습니다.
 
-## 3. DeepL API 키 준비
+## 3. 앱에서 DeepL API 키 설정
 
-**각자 DeepL API 계정의 키**가 필요합니다. 웹 번역기 로그인만으로 설정되지 않습니다. 무료 제공 여부·한도·요금은 본인 계정의 최신 조건을 확인하세요. [공식 시작 안내](https://developers.deepl.com/docs/getting-started/quickstart) · [키 안내](https://developers.deepl.com/docs/getting-started/auth)
+DeepL 웹 번역기 로그인만으로 설정되는 것은 아닙니다. **DeepL API 계정의 키**가 필요합니다. [공식 시작 안내](https://developers.deepl.com/docs/getting-started/quickstart) · [키·인증 안내](https://developers.deepl.com/docs/getting-started/auth)
 
-1. Windows 시작 메뉴에서 **계정의 환경 변수 편집**을 엽니다.
-2. **사용자 변수 → 새로 만들기**: 이름 `DEEPL_API_KEY`, 값은 본인의 API 키로 입력합니다.
-3. 앱을 완전히 종료하고 다시 실행합니다. 터미널에서 실행했다면 새 터미널을 사용하고, 반영되지 않으면 Windows 로그아웃·로그인 후 실행합니다.
+1. 제어판의 **「DeepL 키 설정」**을 누르고 마스킹된 입력 칸에 본인의 API 키를 붙여넣습니다.
+2. **확인**을 누르면 DeepL 사용량을 조회해 키를 확인합니다. 확인에 실패하면 입력한 새 키는 저장하지 않고 기존 키를 유지합니다.
+3. 확인에 성공하면 키를 암호화해 저장하며, 사용량 정보가 제공되는 경우 함께 표시합니다. 변경은 앱 재시작 없이 다음 새 번역 요청부터 적용됩니다.
+4. 변경하려면 같은 버튼에서 새 키를 입력합니다. **빈칸으로 확인하면 앱 저장 키를 삭제**하며, 취소하면 변경하지 않습니다.
 
-키 배지는 환경변수에 값이 있는지만 확인하며, 실제 인증·잔여 한도·번역 성공을 보증하지 않습니다. 키를 저장소·배포 압축·이슈·채팅에 넣지 마세요. **OCR은 로컬에서 수행하지만 인식한 원문과 직전 대사 최대 3줄은 DeepL에 전송됩니다.**
+키는 실행 파일 옆의 `deepl_key.bin`에 **Windows DPAPI의 현재 사용자 범위로 암호화**해 저장합니다. 일반적으로 저장한 PC의 동일 Windows 사용자로 복호화할 수 있습니다. 다른 PC·계정에서는 키를 다시 입력하고, 암호화 파일도 다른 사람에게 보내지 마세요. 정확한 보호 범위와 로밍 환경의 예외는 [Microsoft DPAPI 설명](https://learn.microsoft.com/en-us/windows/win32/api/dpapi/nf-dpapi-cryptprotectdata)을 참고하세요.
+
+**선택 사항(고급):** 환경변수 `DEEPL_API_KEY`도 지원합니다. **복호화 가능한 앱 저장 키 → 환경변수** 순서로 사용합니다. 앱 키를 지워도 환경변수가 남아 있으면 그 키를 사용하므로, 감시 중지는 F10으로 조작하세요. 환경변수 변경은 앱·터미널을 새로 실행해야 반영됩니다.
+
+키 배지는 사용 가능한 키의 출처를 표시하며, 시작할 때마다 DeepL 인증을 수행하지는 않습니다. 저장 시의 **사용량 조회 성공과 실제 번역 성공은 별도**입니다. 키와 `deepl_key.bin`을 GitHub·이슈·채팅·배포 압축에 넣지 마세요. 사용량과 요금은 본인의 DeepL API 계약을 따릅니다.
+
+**OCR은 로컬에서 수행하지만, 인식한 원문과 직전 대사 최대 3줄은 DeepL에 전송됩니다.**
 
 ## 4. 영역 지정 후 지속 번역
 
@@ -78,6 +85,6 @@ Get-FileHash -Algorithm SHA256 .\ScreenTranslator-v0.1.0-win64.7z.001
 
 소스 설치·CUDA 구성·빌드는 [README 개발 안내](../README.md#소스-실행과-빌드)를 따릅니다. `requirements.txt`만 설치하면 적절한 torch/torchvision CPU·CUDA 환경까지 자동 구성되는 것은 아닙니다.
 
-공유용 복사본에는 개인 `settings.json`을 제외하고, `LICENSE`, `THIRD_PARTY_NOTICES.md`, `licenses/`, 사용법을 포함합니다. **exe와 같은 태그·커밋의 소스 및 외부 GPL/LGPL 구성요소의 필요한 소스 제공 경로**를 릴리스에 연결합니다. 본인의 DeepL 키를 함께 보내지 않습니다.
+공유용 복사본에는 개인 `settings.json`과 `deepl_key.bin`을 제외하고, `LICENSE`, `THIRD_PARTY_NOTICES.md`, `licenses/`, 사용법을 포함합니다. **exe와 같은 태그·커밋의 소스 및 외부 GPL/LGPL 구성요소의 필요한 소스 제공 경로**를 릴리스에 연결합니다. 본인의 DeepL 키를 함께 보내지 않습니다.
 
 [GPL-3.0 전문](../LICENSE) · [외부 구성요소 고지](../THIRD_PARTY_NOTICES.md)
