@@ -18,6 +18,7 @@ args = [
     "--collect-data", "transformers", "--copy-metadata", "transformers", "--copy-metadata", "tokenizers",
     "--copy-metadata", "huggingface-hub", "--copy-metadata", "safetensors", "--copy-metadata", "torch",
     "--hidden-import", "PyQt6.sip",
+    "--collect-data", "kernels",                   # python_depends.json, read when transformers imports kernels
     "--collect-binaries", "torchvision",          # its DLLs; the ops library _C_stable.pyd is added below
     *[a for f in ("_C_stable.pyd", "image_stable.pyd")      # nms etc.: PyInstaller does not pick these up
       for a in ("--add-binary", f"{TV / f};torchvision")],
